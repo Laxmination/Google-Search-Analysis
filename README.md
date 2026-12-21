@@ -2,7 +2,7 @@
 
     You can see the search interest analysis of a particular keyword in Google search
     in this project. You can clone this repo. into your IDE and see the search analysis of any keyword
-    by just changing the value of variable 'keyword'.
+    by just changing the value of variable.
 
 ## A bit of information according to recent google search interest:
     As of recent estimates(2026), Google
@@ -33,3 +33,7 @@
     3) A world map needs to be plotted showing the countries that search the keyword most.
     4) We need to extract the time-wise interest of the keyword -- how it trended in different years.
     5) Compare related keywords and plot the graph.
+    6) What might the next 12 weeks look like?
+    6) Which weeks were unusual?
+    7) Which countries have a similar keyword mix?
+    8) Does one keyword help predict another?
