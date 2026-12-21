@@ -1,8 +1,8 @@
 # Google-Search-Analysis
 
     You can see the search interest analysis of a particular keyword in Google search
-    in this project. You can clone this repo. into your IDE and see the search analysis of any keyword
-    by just changing the value of variable.
+    in this project. You can clone this repo. into your IDE and see the search analysis of any
+    keyword using its UI.
 
 ## A bit of information according to recent google search interest:
     As of recent estimates(2026), Google
@@ -37,3 +37,21 @@
     6) Which weeks were unusual?
     7) Which countries have a similar keyword mix?
     8) Does one keyword help predict another?
+
+## Google trend was analysed and modeled using following Modelings:
+
+   1) Holt-Winters forecast:
+        - What might the next 12 weeks look like?
+        - A lower error than the naive forecast is better. If it doesn't win, the notebook uses the naive one.
+
+    2) STL + Isolation Forest:
+        - Which weeks were unusual?
+        - Red dots are candidates to check against the news. It's set to flag about 3%, so it will flag some even in a quiet series.
+
+    3) K-Means clustering:
+        - Which countries have a similar keyword mix?
+        - A silhouette score nearer 1 means clearer groups. A low score means the groups are weak.
+
+    4) Granger lead-lag:
+        - Does one keyword help predict another?
+        - An adjusted p below 0.05 suggests it might. It doesn't show cause.
